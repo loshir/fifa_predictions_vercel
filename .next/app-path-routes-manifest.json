@@ -1,0 +1,18 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/calculate-points/route": "/api/calculate-points",
+  "/api/debug/route": "/api/debug",
+  "/api/leaderboard/route": "/api/leaderboard",
+  "/api/matches/route": "/api/matches",
+  "/api/predictions/route": "/api/predictions",
+  "/api/profiles/route": "/api/profiles",
+  "/api/sync-matches/route": "/api/sync-matches",
+  "/auth/complete-profile/page": "/auth/complete-profile",
+  "/auth/login/page": "/auth/login",
+  "/auth/signup/page": "/auth/signup",
+  "/favicon.ico/route": "/favicon.ico",
+  "/leaderboard/page": "/leaderboard",
+  "/page": "/",
+  "/predictions/page": "/predictions"
+}
